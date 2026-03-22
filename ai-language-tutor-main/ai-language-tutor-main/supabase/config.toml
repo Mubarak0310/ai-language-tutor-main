@@ -1,0 +1,7 @@
+project_id = "kaqudoprfmlwfgdtgosm"
+
+[functions.analyze-grammar]
+verify_jwt = false
+
+[functions.generate-quiz]
+verify_jwt = false
